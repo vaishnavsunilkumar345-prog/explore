@@ -1,0 +1,1228 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar System Explorer — Cobalt Meridian</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="859ba49ada6cae5a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cobalt': '#3B82F6',
+        'accent': '#BFDBFE',
+        'light-primary': '#0058BE',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2170E4',
+        'light-on-primary-container': '#FEFCFF',
+        'light-secondary': '#495E8A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B6CCFF',
+        'light-on-secondary-container': '#405682',
+        'light-tertiary': '#924700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B75B00',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FF',
+        'light-on-background': '#181B25',
+        'light-surface': '#FAF9FF',
+        'light-surface-dim': '#D7D9E7',
+        'light-surface-bright': '#FAF9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F3FF',
+        'light-surface-container': '#EBEDFB',
+        'light-surface-container-high': '#E5E8F5',
+        'light-surface-container-highest': '#DFE2EF',
+        'light-on-surface': '#181B25',
+        'light-surface-variant': '#DEE2F2',
+        'light-on-surface-variant': '#424754',
+        'light-outline': '#727785',
+        'light-outline-variant': '#C2C6D6',
+        'light-inverse-surface': '#2C303A',
+        'light-inverse-on-surface': '#EEF0FE',
+        'light-inverse-primary': '#ADC6FF',
+        'dark-primary': '#ADC6FF',
+        'dark-on-primary': '#002E6A',
+        'dark-primary-container': '#4D8EFF',
+        'dark-on-primary-container': '#001C46',
+        'dark-secondary': '#B1C6F9',
+        'dark-on-secondary': '#182F59',
+        'dark-secondary-container': '#304671',
+        'dark-on-secondary-container': '#9FB5E7',
+        'dark-tertiary': '#FFB786',
+        'dark-on-tertiary': '#502400',
+        'dark-tertiary-container': '#DF7412',
+        'dark-on-tertiary-container': '#351600',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F131C',
+        'dark-on-background': '#DFE2EF',
+        'dark-surface': '#0F131C',
+        'dark-surface-dim': '#0F131C',
+        'dark-surface-bright': '#353943',
+        'dark-surface-container-lowest': '#0A0E17',
+        'dark-surface-container-low': '#181B25',
+        'dark-surface-container': '#1C1F29',
+        'dark-surface-container-high': '#262A34',
+        'dark-surface-container-highest': '#31353F',
+        'dark-on-surface': '#DFE2EF',
+        'dark-surface-variant': '#424754',
+        'dark-on-surface-variant': '#C2C6D6',
+        'dark-outline': '#8C909F',
+        'dark-outline-variant': '#424754',
+        'dark-inverse-surface': '#DFE2EF',
+        'dark-inverse-on-surface': '#2C303A',
+        'dark-inverse-primary': '#005AC2',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    #space-canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+    #space-canvas:active { cursor: grabbing; }
+    .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+    .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+    .custom-scrollbar::-webkit-scrollbar-thumb { background: #424754; border-radius: 9999px; }
+  </style>
+</head>
+<body class="bg-dark-surface-container-lowest text-dark-on-surface font-body antialiased">
+  <div id="app-root" class="relative min-h-screen w-full overflow-hidden bg-dark-surface-container-lowest">
+    <!-- Full-Viewport 3D Solar System Canvas -->
+    <div class="absolute inset-0 z-0">
+      <canvas id="space-canvas" aria-label="Interactive 3D Solar System"></canvas>
+    </div>
+
+    <!-- Top Observatory Header Bar -->
+    <header class="absolute top-0 left-0 right-0 z-20 p-page-margin pointer-events-none flex items-center justify-between gap-gutter-md">
+      <div class="pointer-events-auto flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-low border border-dark-outline-variant">
+        <span class="material-symbols-outlined text-headline-md text-dark-primary" aria-hidden="true">planet</span>
+        <div class="flex flex-col">
+          <h1 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Solar System Explorer</h1>
+          <div class="flex items-center gap-gutter-sm">
+            <span id="sim-clock" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">2026-12-15 · LIVE ORBIT</span>
+            <span id="focus-indicator" class="font-label text-label-sm text-dark-primary" data-design-text-token="label-sm">Heliocentric Overview</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pointer-events-auto flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded-md bg-dark-surface-container-low border border-dark-outline-variant">
+        <div class="flex items-center gap-gutter-xs pr-gutter-sm border-r border-dark-outline-variant" role="group" aria-label="Simulation speed">
+          <button id="btn-pause" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Pause simulation" class="inline-flex items-center justify-center w-8 h-8 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cobalt transition-colors duration-state-change ease-state-change">
+            <span id="icon-pause" class="material-symbols-outlined text-title-md" aria-hidden="true">pause</span>
+          </button>
+          <button type="button" data-speed="1" class="speed-btn px-gutter-sm py-gutter-xs rounded font-mono text-mono-sm bg-dark-primary text-dark-on-primary transition-colors duration-state-change" data-design-text-token="mono-sm">1×</button>
+          <button type="button" data-speed="8" class="speed-btn px-gutter-sm py-gutter-xs rounded font-mono text-mono-sm bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="mono-sm">8×</button>
+          <button type="button" data-speed="30" class="speed-btn px-gutter-sm py-gutter-xs rounded font-mono text-mono-sm bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="mono-sm">30×</button>
+        </div>
+
+        <button id="btn-orbits" type="button" aria-pressed="true" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-dark-surface-container-high text-dark-primary border border-dark-outline-variant font-label text-label-sm hover:bg-dark-surface-bright transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">orbit</span>
+          <span data-design-text-token="label-sm">Orbits</span>
+        </button>
+
+        <button id="btn-reset" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant font-label text-label-sm hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cobalt transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">center_focus_strong</span>
+          <span data-design-text-token="label-sm">Reset View</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Contextual Left Detail Sheet (opens when any celestial body is selected) -->
+    <aside id="detail-sheet" aria-label="Celestial body inspector" hidden class="absolute top-24 left-page-margin bottom-24 w-96 z-30 rounded-md bg-dark-surface-container border border-dark-outline-variant flex flex-col overflow-hidden transition-transform duration-surface-enter ease-surface-enter">
+      <!-- Sheet Header -->
+      <div class="p-gutter-md border-b border-dark-outline-variant flex items-start justify-between gap-gutter-sm bg-dark-surface-container-low">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span id="detail-badge" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Terrestrial Planet</span>
+            <span id="detail-live-tag" class="inline-flex items-center gap-gutter-xs font-mono text-mono-sm text-dark-tertiary" data-design-text-token="mono-sm">LIVE TRACKING</span>
+          </div>
+          <h2 id="detail-title" class="font-display text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">Venus</h2>
+        </div>
+
+        <button id="btn-close-sheet" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Close detail panel" class="inline-flex items-center justify-center w-8 h-8 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cobalt transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Tabs Navigation (from Component Kit) -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex-1 flex flex-col min-h-0">
+        <div role="tablist" aria-label="Celestial body sections" class="grid grid-cols-3 border-b border-dark-outline-variant bg-dark-surface-container-low">
+          <button role="tab" id="tab-overview" aria-selected="true" aria-controls="panel-overview" tabindex="0" class="detail-tab py-gutter-sm px-gutter-sm border-b-2 border-cobalt text-dark-primary font-label text-label-lg text-center transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Overview</span>
+          </button>
+          <button role="tab" id="tab-history" aria-selected="false" aria-controls="panel-history" tabindex="-1" class="detail-tab py-gutter-sm px-gutter-sm border-b-2 border-transparent text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg text-center transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Past History</span>
+          </button>
+          <button role="tab" id="tab-moons" aria-selected="false" aria-controls="panel-moons" tabindex="-1" class="detail-tab py-gutter-sm px-gutter-sm border-b-2 border-transparent text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg text-center transition-colors duration-state-change">
+            <span id="tab-moons-label" data-design-text-token="label-lg">Moons</span>
+          </button>
+        </div>
+
+        <!-- Scrollable Tab Panels -->
+        <div class="flex-1 overflow-y-auto custom-scrollbar p-gutter-md">
+          <!-- Panel 1: Overview -->
+          <div role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0" class="flex flex-col gap-gutter-md">
+            <p id="detail-summary" class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md"></p>
+
+            <!-- 2x2 Telemetry Grid -->
+            <div id="detail-metrics" class="grid grid-cols-2 gap-gutter-sm items-stretch"></div>
+
+            <!-- Physical & Atmospheric Breakdown -->
+            <div class="p-gutter-md rounded bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-gutter-sm">
+              <h3 class="font-label text-label-sm uppercase text-dark-on-surface-variant" data-design-text-token="label-sm">Composition &amp; Dynamics</h3>
+              <dl id="detail-facts" class="flex flex-col gap-gutter-xs"></dl>
+            </div>
+          </div>
+
+          <!-- Panel 2: Past History -->
+          <div role="tabpanel" id="panel-history" aria-labelledby="tab-history" tabindex="0" hidden class="flex flex-col gap-gutter-sm">
+            <p class="font-body text-body-sm text-dark-on-surface-variant mb-gutter-xs" data-design-text-token="body-sm">
+              Key astronomical discoveries, spacecraft flybys, and surface missions.
+            </p>
+            <div id="detail-history-list" class="flex flex-col gap-gutter-sm"></div>
+          </div>
+
+          <!-- Panel 3: Moons -->
+          <div role="tabpanel" id="panel-moons" aria-labelledby="tab-moons" tabindex="0" hidden class="flex flex-col gap-gutter-sm">
+            <div id="detail-moons-list" class="flex flex-col gap-gutter-sm"></div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Floating Hint Pill (when no body is focused) -->
+    <div id="explore-hint" class="absolute top-24 left-page-margin z-10 pointer-events-none px-gutter-md py-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant flex items-center gap-gutter-sm">
+      <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">ads_click</span>
+      <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Click any planet, the Sun, or Pluto to track its live orbit and inspect history &amp; moons. Drag to rotate, scroll to zoom.</span>
+    </div>
+
+    <!-- Bottom Orbital Quick-Jump Dock -->
+    <nav aria-label="Solar system bodies" class="absolute bottom-page-margin left-1/2 -translate-x-1/2 z-20 max-w-full px-gutter-md">
+      <div id="orbital-dock" class="flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-md bg-dark-surface-container-low border border-dark-outline-variant overflow-x-auto">
+        <!-- Populated dynamically from SOLAR_DATA -->
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      const SOLAR_DATA = [
+        {
+          id: 'sun',
+          name: 'Sun',
+          type: 'G-Type Main-Sequence Star',
+          color: '#FDB813',
+          glow: '#F59E0B',
+          radius: 26,
+          orbitRadius: 0,
+          orbitSpeed: 0,
+          tilt: 7.25,
+          summary: 'The gravitational and radiative anchor of our solar system, holding 99.86% of its total mass and fusing 600 million tons of hydrogen into helium every second.',
+          metrics: [
+            { label: 'Diameter', value: '1,392,700 km' },
+            { label: 'Core Temp', value: '15,000,000 °C' },
+            { label: 'Surface Temp', value: '5,500 °C' },
+            { label: 'Galactic Orbit', value: '230M yrs' }
+          ],
+          facts: [
+            { k: 'Composition', v: '73% Hydrogen, 25% Helium' },
+            { k: 'Rotation Period', v: '25.4 Earth days (equator)' },
+            { k: 'Age', v: '4.603 billion years' }
+          ],
+          history: [
+            { year: '1859', title: 'Carrington Event Observed', desc: 'Richard Carrington recorded the first solar flare, linking solar storms to Earth auroras.' },
+            { year: '1995', title: 'SOHO Observatory Launched', desc: 'ESA/NASA spacecraft began continuous monitoring of the solar corona and helioseismology.' },
+            { year: '2018', title: 'Parker Solar Probe', desc: 'Became the first spacecraft to fly directly through the Sun’s upper corona.' }
+          ],
+          moons: []
+        },
+        {
+          id: 'mercury',
+          name: 'Mercury',
+          type: 'Terrestrial Planet',
+          color: '#A5A19D',
+          glow: '#78716C',
+          radius: 4.5,
+          orbitRadius: 68,
+          orbitSpeed: 0.041,
+          tilt: 0.03,
+          summary: 'The smallest and innermost planet, racing around the Sun every 88 days across an ancient, heavily cratered iron-rich crust with extreme day-to-night temperature swings.',
+          metrics: [
+            { label: 'Distance', value: '0.39 AU' },
+            { label: 'Orbital Speed', value: '47.36 km/s' },
+            { label: 'Orbital Period', value: '88 days' },
+            { label: 'Surface Temp', value: '-180 to 430 °C' }
+          ],
+          facts: [
+            { k: 'Diameter', v: '4,879 km' },
+            { k: 'Solar Day', v: '176 Earth days' },
+            { k: 'Atmosphere', v: 'Ultra-thin exosphere' }
+          ],
+          history: [
+            { year: '1974', title: 'Mariner 10 Flybys', desc: 'First spacecraft to photograph Mercury, mapping 45% of its cratered surface.' },
+            { year: '2011', title: 'MESSENGER Enters Orbit', desc: 'Confirmed water ice inside permanently shadowed polar craters and mapped the planet globally.' },
+            { year: '2018', title: 'BepiColombo Launch', desc: 'Joint ESA/JAXA mission en route to study Mercury’s magnetosphere and interior.' }
+          ],
+          moons: []
+        },
+        {
+          id: 'venus',
+          name: 'Venus',
+          type: 'Terrestrial Planet',
+          color: '#E8C37A',
+          glow: '#D97706',
+          radius: 7.2,
+          orbitRadius: 102,
+          orbitSpeed: 0.028,
+          tilt: 177.4,
+          summary: 'Often called Earth’s twin in size, Venus spins backward under a crushing carbon dioxide atmosphere and sulfuric acid clouds that drive a runaway greenhouse effect.',
+          metrics: [
+            { label: 'Distance', value: '0.72 AU' },
+            { label: 'Orbital Speed', value: '35.02 km/s' },
+            { label: 'Orbital Period', value: '225 days' },
+            { label: 'Mean Temp', value: '464 °C' }
+          ],
+          facts: [
+            { k: 'Diameter', v: '12,104 km' },
+            { k: 'Rotation', v: '243 Earth days (retrograde)' },
+            { k: 'Surface Pressure', v: '92 bar (92× Earth)' }
+          ],
+          history: [
+            { year: '1962', title: 'Mariner 2 Flyby', desc: 'First successful interplanetary spacecraft flyby, revealing Venus’s scorching surface temperatures.' },
+            { year: '1970', title: 'Venera 7 Touchdown', desc: 'First spacecraft to soft-land on another planet and transmit telemetry from the surface.' },
+            { year: '1982', title: 'Venera 13 Color Panorama', desc: 'Survived 127 minutes on the basaltic plains, sending back the first color surface photos.' },
+            { year: '1990', title: 'Magellan Radar Mapping', desc: 'Mapped 98% of Venus’s volcanic terrain through its opaque cloud deck using synthetic aperture radar.' }
+          ],
+          moons: []
+        },
+        {
+          id: 'earth',
+          name: 'Earth',
+          type: 'Terrestrial Planet',
+          color: '#3B82F6',
+          glow: '#60A5FA',
+          radius: 7.8,
+          orbitRadius: 142,
+          orbitSpeed: 0.021,
+          tilt: 23.44,
+          summary: 'Our home world: an ocean-covered rocky planet protected by a dipolar magnetic field and nitrogen-oxygen atmosphere within the Sun’s habitable zone.',
+          metrics: [
+            { label: 'Distance', value: '1.00 AU' },
+            { label: 'Orbital Speed', value: '29.78 km/s' },
+            { label: 'Orbital Period', value: '365.25 days' },
+            { label: 'Mean Temp', value: '15 °C' }
+          ],
+          facts: [
+            { k: 'Diameter', v: '12,742 km' },
+            { k: 'Rotation', v: '23h 56m 4s' },
+            { k: 'Surface Water', v: '71% liquid oceans' }
+          ],
+          history: [
+            { year: '1968', title: 'Apollo 8 Earthrise', desc: 'Astronauts captured the iconic color photograph of Earth rising above the lunar horizon.' },
+            { year: '1990', title: 'Pale Blue Dot', desc: 'Voyager 1 turned its camera back from 6 billion km away, capturing Earth as a single pixel.' },
+            { year: '2015', title: 'DSCOVR L1 View', desc: 'Began continuous sunlit full-disc Earth climate monitoring from the Sun-Earth L1 point.' }
+          ],
+          moons: [
+            { id: 'moon', name: 'The Moon', radius: 2.2, dist: 16, speed: 0.14, color: '#CBD5E1', diameter: '3,474 km', period: '27.3 days', desc: 'Tidally locked natural satellite stabilizing Earth’s axial tilt and driving ocean tides.' }
+          ]
+        },
+        {
+          id: 'mars',
+          name: 'Mars',
+          type: 'Terrestrial Planet',
+          color: '#E05A47',
+          glow: '#EA580C',
+          radius: 5.5,
+          orbitRadius: 184,
+          orbitSpeed: 0.016,
+          tilt: 25.19,
+          summary: 'A cold desert world colored by iron oxide dust, home to Olympus Mons—the tallest volcano in the solar system—and ancient river deltas carved by liquid water.',
+          metrics: [
+            { label: 'Distance', value: '1.52 AU' },
+            { label: 'Orbital Speed', value: '24.07 km/s' },
+            { label: 'Orbital Period', value: '687 days' },
+            { label: 'Mean Temp', value: '-65 °C' }
+          ],
+          facts: [
+            { k: 'Diameter', v: '6,779 km' },
+            { k: 'Martian Sol', v: '24h 37m' },
+            { k: 'Atmosphere', v: '95% Carbon Dioxide' }
+          ],
+          history: [
+            { year: '1976', title: 'Viking 1 & 2 Landers', desc: 'Conducted the first long-duration surface science and soil biology experiments on Mars.' },
+            { year: '2012', title: 'Curiosity in Gale Crater', desc: 'Confirmed ancient freshwater lakebeds capable of supporting microbial life.' },
+            { year: '2021', title: 'Perseverance & Ingenuity', desc: 'Collected rock core samples in Jezero Crater and achieved powered flight on another world.' }
+          ],
+          moons: [
+            { id: 'phobos', name: 'Phobos', radius: 1.4, dist: 11, speed: 0.22, color: '#9CA3AF', diameter: '22.5 km', period: '7.6 hrs', desc: 'Innermost Martian moon orbiting faster than Mars rotates, slowly spiraling inward.' },
+            { id: 'deimos', name: 'Deimos', radius: 1.2, dist: 16, speed: 0.12, color: '#94A3B8', diameter: '12.4 km', period: '30.3 hrs', desc: 'Small, cratered outer moon likely captured from the asteroid belt.' }
+          ]
+        },
+        {
+          id: 'jupiter',
+          name: 'Jupiter',
+          type: 'Gas Giant',
+          color: '#D8A373',
+          glow: '#D97706',
+          radius: 16,
+          orbitRadius: 252,
+          orbitSpeed: 0.009,
+          tilt: 3.13,
+          summary: 'The largest planet in the solar system—more than twice as massive as all other planets combined—crowned by the centuries-old Great Red Spot anticyclonic storm.',
+          metrics: [
+            { label: 'Distance', value: '5.20 AU' },
+            { label: 'Orbital Speed', value: '13.07 km/s' },
+            { label: 'Orbital Period', value: '11.86 yrs' },
+            { label: 'Cloud Temp', value: '-110 °C' }
+          ],
+          facts: [
+            { k: 'Diameter', v: '139,820 km' },
+            { k: 'Rotation', v: '9h 55m (fastest)' },
+            { k: 'Known Moons', v: '95 confirmed' }
+          ],
+          history: [
+            { year: '1610', title: 'Galilean Moons Discovered', desc: 'Galileo Galilei observed Io, Europa, Ganymede, and Callisto, proving not everything orbits Earth.' },
+            { year: '1979', title: 'Voyager 1 & 2 Flybys', desc: 'Discovered active volcanism on Io and Jupiter’s faint dusty ring system.' },
+            { year: '2016', title: 'Juno Polar Orbit', desc: 'Revealed Jupiter’s deep atmospheric ammonia plumes and complex magnetic core.' }
+          ],
+          moons: [
+            { id: 'io', name: 'Io', radius: 2.0, dist: 23, speed: 0.18, color: '#FACC15', diameter: '3,643 km', period: '1.77 days', desc: 'Most volcanically active body in the solar system, heated by tidal flexing.' },
+            { id: 'europa', name: 'Europa', radius: 1.9, dist: 28, speed: 0.13, color: '#E2E8F0', diameter: '3,121 km', period: '3.55 days', desc: 'Smooth water-ice crust hiding a global subsurface saltwater ocean.' },
+            { id: 'ganymede', name: 'Ganymede', radius: 2.5, dist: 34, speed: 0.09, color: '#94A3B8', diameter: '5,268 km', period: '7.15 days', desc: 'Largest moon in the solar system—bigger than Mercury—with its own magnetosphere.' },
+            { id: 'callisto', name: 'Callisto', radius: 2.3, dist: 40, speed: 0.06, color: '#64748B', diameter: '4,820 km', period: '16.69 days', desc: 'Ancient, heavily cratered ice-rock world at the edge of Jupiter’s radiation belt.' }
+          ]
+        },
+        {
+          id: 'saturn',
+          name: 'Saturn',
+          type: 'Gas Giant',
+          color: '#E5C98B',
+          glow: '#CA8A04',
+          radius: 13.5,
+          orbitRadius: 328,
+          orbitSpeed: 0.006,
+          tilt: 26.73,
+          hasRings: true,
+          summary: 'Adorned with an expansive ring system of water ice and rocky debris, Saturn is a low-density gas giant with a hexagonal jet stream circling its north pole.',
+          metrics: [
+            { label: 'Distance', value: '9.58 AU' },
+            { label: 'Orbital Speed', value: '9.68 km/s' },
+            { label: 'Orbital Period', value: '29.45 yrs' },
+            { label: 'Cloud Temp', value: '-140 °C' }
+          ],
+          facts: [
+            { k: 'Diameter', v: '116,460 km' },
+            { k: 'Ring Span', v: '282,000 km wide' },
+            { k: 'Known Moons', v: '146 confirmed' }
+          ],
+          history: [
+            { year: '1655', title: 'Huygens Identifies Rings & Titan', desc: 'Christiaan Huygens resolved Saturn’s rings as a thin disk and discovered Titan.' },
+            { year: '2004', title: 'Cassini-Huygens Arrival', desc: 'Orbited Saturn for 13 years, landing the Huygens probe on Titan and discovering Enceladus plumes.' }
+          ],
+          moons: [
+            { id: 'titan', name: 'Titan', radius: 2.5, dist: 27, speed: 0.10, color: '#F59E0B', diameter: '5,150 km', period: '15.9 days', desc: 'Only moon with a thick nitrogen atmosphere and liquid methane-ethane seas.' },
+            { id: 'enceladus', name: 'Enceladus', radius: 1.5, dist: 21, speed: 0.17, color: '#F8FAFC', diameter: '504 km', period: '1.37 days', desc: 'Bright icy moon venting geysers of water vapor from a warm subsurface ocean.' }
+          ]
+        },
+        {
+          id: 'uranus',
+          name: 'Uranus',
+          type: 'Ice Giant',
+          color: '#7DD3FC',
+          glow: '#38BDF8',
+          radius: 9.8,
+          orbitRadius: 396,
+          orbitSpeed: 0.004,
+          tilt: 97.77,
+          summary: 'An ice giant rolling on its side with a 98-degree axial tilt, causing extreme 42-year seasons beneath a cold methane-tinted cyan atmosphere.',
+          metrics: [
+            { label: 'Distance', value: '19.22 AU' },
+            { label: 'Orbital Speed', value: '6.80 km/s' },
+            { label: 'Orbital Period', value: '84.02 yrs' },
+            { label: 'Cloud Temp', value: '-195 °C' }
+          ],
+          facts: [
+            { k: 'Diameter', v: '50,724 km' },
+            { k: 'Axial Tilt', v: '97.77° (sideways)' },
+            { k: 'Known Moons', v: '28 confirmed' }
+          ],
+          history: [
+            { year: '1781', title: 'Herschel’s Discovery', desc: 'William Herschel discovered Uranus, the first planet found using a telescope.' },
+            { year: '1986', title: 'Voyager 2 Flyby', desc: 'The only spacecraft to visit Uranus, discovering 10 new moons and a tilted magnetic field.' }
+          ],
+          moons: [
+            { id: 'titania', name: 'Titania', radius: 1.7, dist: 18, speed: 0.12, color: '#CBD5E1', diameter: '1,578 km', period: '8.7 days', desc: 'Uranus’s largest moon, scarred by giant fault canyons.' },
+            { id: 'oberon', name: 'Oberon', radius: 1.6, dist: 23, speed: 0.09, color: '#94A3B8', diameter: '1,523 km', period: '13.5 days', desc: 'Outermost major Uranian moon with dark crater floors.' }
+          ]
+        },
+        {
+          id: 'neptune',
+          name: 'Neptune',
+          type: 'Ice Giant',
+          color: '#3B82F6',
+          glow: '#2563EB',
+          radius: 9.5,
+          orbitRadius: 454,
+          orbitSpeed: 0.003,
+          tilt: 28.32,
+          summary: 'The windiest planet in the solar system, swept by supersonic 2,100 km/h storms in a deep azure methane atmosphere 30 times farther from the Sun than Earth.',
+          metrics: [
+            { label: 'Distance', value: '30.05 AU' },
+            { label: 'Orbital Speed', value: '5.43 km/s' },
+            { label: 'Orbital Period', value: '164.8 yrs' },
+            { label: 'Cloud Temp', value: '-200 °C' }
+          ],
+          facts: [
+            { k: 'Diameter', v: '49,244 km' },
+            { k: 'Peak Winds', v: '2,100 km/h' },
+            { k: 'Known Moons', v: '16 confirmed' }
+          ],
+          history: [
+            { year: '1846', title: 'Predicted by Mathematics', desc: 'Urbain Le Verrier and John Couch Adams predicted Neptune’s position before it was ever seen.' },
+            { year: '1989', title: 'Voyager 2 & Great Dark Spot', desc: 'Captured close-up views of Neptune’s supersonic storms and nitrogen geysers on Triton.' }
+          ],
+          moons: [
+            { id: 'triton', name: 'Triton', radius: 2.0, dist: 19, speed: -0.12, color: '#E2E8F0', diameter: '2,707 km', period: '5.88 days', desc: 'Retrograde Kuiper Belt capture with active nitrogen-ice geysers.' }
+          ]
+        },
+        {
+          id: 'pluto',
+          name: 'Pluto',
+          type: 'Dwarf Planet · Kuiper Belt',
+          color: '#D6C4B0',
+          glow: '#A8A29E',
+          radius: 4.0,
+          orbitRadius: 512,
+          orbitSpeed: 0.0022,
+          tilt: 122.5,
+          inclination: 0.18,
+          summary: 'A complex icy world in the Kuiper Belt featuring vast nitrogen-ice glaciers in Tombaugh Regio, towering water-ice mountains, and a binary dance with its giant moon Charon.',
+          metrics: [
+            { label: 'Distance', value: '39.48 AU' },
+            { label: 'Orbital Speed', value: '4.74 km/s' },
+            { label: 'Orbital Period', value: '247.9 yrs' },
+            { label: 'Surface Temp', value: '-229 °C' }
+          ],
+          facts: [
+            { k: 'Diameter', v: '2,377 km' },
+            { k: 'Rotation', v: '6.39 Earth days' },
+            { k: 'Region', v: 'Kuiper Belt' }
+          ],
+          history: [
+            { year: '1930', title: 'Discovered at Lowell Observatory', desc: 'Clyde Tombaugh identified Pluto by comparing photographic plates with a blink comparator.' },
+            { year: '2006', title: 'Reclassified as Dwarf Planet', desc: 'IAU defined planetary criteria following the discovery of Eris and other Kuiper Belt objects.' },
+            { year: '2015', title: 'New Horizons Historic Flyby', desc: 'Revealed Pluto’s heart-shaped nitrogen glacier Sputnik Planitia and tenuous blue haze.' }
+          ],
+          moons: [
+            { id: 'charon', name: 'Charon', radius: 1.9, dist: 12, speed: 0.14, color: '#94A3B8', diameter: '1,212 km', period: '6.39 days', desc: 'Half the size of Pluto—the two worlds are mutually tidally locked like a double planet.' },
+            { id: 'nix', name: 'Nix', radius: 1.0, dist: 17, speed: 0.09, color: '#CBD5E1', diameter: '49 km', period: '24.9 days', desc: 'Small, tumbling elongated moon discovered by Hubble in 2005.' }
+          ]
+        }
+      ];
+
+      const canvas = document.getElementById('space-canvas');
+      const ctx = canvas.getContext('2d');
+      const detailSheet = document.getElementById('detail-sheet');
+      const exploreHint = document.getElementById('explore-hint');
+      const focusIndicator = document.getElementById('focus-indicator');
+      const orbitalDock = document.getElementById('orbital-dock');
+
+      let width = window.innerWidth;
+      let height = window.innerHeight;
+      let dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      // Camera state
+      const cam = {
+        yaw: 0.35,
+        pitch: 0.48,
+        zoom: 1.05,
+        targetX: 0,
+        targetY: 0,
+        targetZ: 0,
+        goalZoom: 1.05
+      };
+
+      let simTime = 0;
+      let speedMultiplier = 1;
+      let isPaused = false;
+      let showOrbits = true;
+      let selectedBodyId = null;
+      let selectedMoonId = null;
+
+      // Generate deterministic starfield
+      const stars = Array.from({ length: 420 }, (_, i) => {
+        const s1 = Math.sin(i * 12.9898) * 43758.5453;
+        const s2 = Math.sin(i * 78.233) * 24634.6345;
+        const s3 = Math.sin(i * 45.164) * 19283.1234;
+        return {
+          theta: (s1 - Math.floor(s1)) * Math.PI * 2,
+          phi: Math.acos(2 * (s2 - Math.floor(s2)) - 1),
+          size: 0.6 + (s3 - Math.floor(s3)) * 1.4,
+          alpha: 0.25 + (s1 - Math.floor(s1)) * 0.65
+        };
+      });
+
+      // Asteroid belt particles
+      const asteroids = Array.from({ length: 180 }, (_, i) => {
+        const angle = (i / 180) * Math.PI * 2 + (i % 7) * 0.11;
+        const r = 210 + ((i * 37) % 24);
+        const y = ((i * 13) % 9) - 4;
+        return { angle, r, y, size: 0.8 + (i % 3) * 0.45 };
+      });
+
+      // Initialize planetary orbital angles
+      SOLAR_DATA.forEach((b, idx) => {
+        b.angle = idx * 1.15;
+        b.worldPos = { x: 0, y: 0, z: 0 };
+        b.screenPos = { x: 0, y: 0, scale: 1, r: b.radius };
+        b.moons.forEach((m, mIdx) => {
+          m.angle = mIdx * 2.1;
+          m.worldPos = { x: 0, y: 0, z: 0 };
+          m.screenPos = { x: 0, y: 0, scale: 1, r: m.radius };
+        });
+      });
+
+      function resize() {
+        width = window.innerWidth;
+        height = window.innerHeight;
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      window.addEventListener('resize', resize);
+      resize();
+
+      // 3D projection helper
+      function project(wx, wy, wz) {
+        const dx = wx - cam.targetX;
+        const dy = wy - cam.targetY;
+        const dz = wz - cam.targetZ;
+
+        // Rotate around Y (yaw)
+        const cy = Math.cos(cam.yaw);
+        const sy = Math.sin(cam.yaw);
+        const x1 = dx * cy - dz * sy;
+        const z1 = dx * sy + dz * cy;
+
+        // Rotate around X (pitch)
+        const cp = Math.cos(cam.pitch);
+        const sp = Math.sin(cam.pitch);
+        const y2 = dy * cp - z1 * sp;
+        const z2 = dy * sp + z1 * cp;
+
+        const fov = 780 * cam.zoom;
+        const dist = 760 + z2;
+        if (dist < 40) return null;
+        const scale = fov / dist;
+        const offsetX = selectedBodyId ? width * 0.58 : width * 0.5;
+        return {
+          x: offsetX + x1 * scale,
+          y: height * 0.48 + y2 * scale,
+          scale,
+          depth: dist
+        };
+      }
+
+      function shadeColor(hex, percent) {
+        const num = parseInt(hex.replace('#', ''), 16);
+        const amt = Math.round(2.55 * percent);
+        const R = Math.min(255, Math.max(0, (num >> 16) + amt));
+        const G = Math.min(255, Math.max(0, ((num >> 8) & 0x00FF) + amt));
+        const B = Math.min(255, Math.max(0, (num & 0x0000FF) + amt));
+        return '#' + (0x1000000 + R * 0x10000 + G * 0x100 + B).toString(16).slice(1);
+      }
+
+      function drawBodySphere(b, sx, sy, sr, isSun) {
+        if (isSun) {
+          const corona = ctx.createRadialGradient(sx, sy, sr * 0.4, sx, sy, sr * 2.8);
+          corona.addColorStop(0, 'rgba(253, 184, 19, 0.95)');
+          corona.addColorStop(0.35, 'rgba(245, 158, 11, 0.42)');
+          corona.addColorStop(1, 'rgba(245, 158, 11, 0)');
+          ctx.fillStyle = corona;
+          ctx.beginPath();
+          ctx.arc(sx, sy, sr * 2.8, 0, Math.PI * 2);
+          ctx.fill();
+
+          const core = ctx.createRadialGradient(sx - sr * 0.25, sy - sr * 0.25, sr * 0.1, sx, sy, sr);
+          core.addColorStop(0, '#FEF08A');
+          core.addColorStop(0.65, '#FDB813');
+          core.addColorStop(1, '#EA580C');
+          ctx.fillStyle = core;
+          ctx.beginPath();
+          ctx.arc(sx, sy, sr, 0, Math.PI * 2);
+          ctx.fill();
+          return;
+        }
+
+        // Subtle atmospheric glow
+        if (sr > 4) {
+          const glow = ctx.createRadialGradient(sx, sy, sr * 0.8, sx, sy, sr * 1.45);
+          glow.addColorStop(0, b.glow + '33');
+          glow.addColorStop(1, 'transparent');
+          ctx.fillStyle = glow;
+          ctx.beginPath();
+          ctx.arc(sx, sy, sr * 1.45, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // Lit 3D sphere shading oriented toward Sun
+        const sunScreen = SOLAR_DATA[0].screenPos;
+        const lx = sunScreen ? (sunScreen.x - sx) : -1;
+        const ly = sunScreen ? (sunScreen.y - sy) : -1;
+        const lLen = Math.hypot(lx, ly) || 1;
+        const hx = sx + (lx / lLen) * sr * 0.42;
+        const hy = sy + (ly / lLen) * sr * 0.42;
+
+        const grad = ctx.createRadialGradient(hx, hy, sr * 0.08, sx, sy, sr);
+        grad.addColorStop(0, shadeColor(b.color, 30));
+        grad.addColorStop(0.55, b.color);
+        grad.addColorStop(1, shadeColor(b.color, -55));
+
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.arc(sx, sy, sr, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Saturn's 3D ring system
+        if (b.hasRings && sr > 4) {
+          ctx.save();
+          ctx.translate(sx, sy);
+          ctx.rotate(-0.22);
+          ctx.scale(1, 0.36);
+          ctx.beginPath();
+          ctx.arc(0, 0, sr * 2.15, 0, Math.PI * 2);
+          ctx.strokeStyle = 'rgba(229, 201, 139, 0.55)';
+          ctx.lineWidth = Math.max(1.5, sr * 0.34);
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.arc(0, 0, sr * 1.65, 0, Math.PI * 2);
+          ctx.strokeStyle = 'rgba(212, 175, 110, 0.35)';
+          ctx.lineWidth = Math.max(1, sr * 0.16);
+          ctx.stroke();
+          ctx.restore();
+        }
+      }
+
+      function render() {
+        if (!isPaused) {
+          simTime += 0.016 * speedMultiplier;
+        }
+
+        // Update positions
+        SOLAR_DATA.forEach((b) => {
+          if (b.orbitRadius > 0) {
+            if (!isPaused) b.angle += b.orbitSpeed * 0.18 * speedMultiplier;
+            const inc = b.inclination || 0;
+            b.worldPos.x = Math.cos(b.angle) * b.orbitRadius;
+            b.worldPos.z = Math.sin(b.angle) * b.orbitRadius;
+            b.worldPos.y = Math.sin(b.angle) * b.orbitRadius * inc;
+          }
+          b.moons.forEach((m) => {
+            if (!isPaused) m.angle += m.speed * 0.25 * speedMultiplier;
+            m.worldPos.x = b.worldPos.x + Math.cos(m.angle) * m.dist;
+            m.worldPos.z = b.worldPos.z + Math.sin(m.angle) * m.dist;
+            m.worldPos.y = b.worldPos.y + Math.sin(m.angle * 0.7) * 2.2;
+          });
+        });
+
+        // Smooth camera tracking
+        let goalX = 0, goalY = 0, goalZ = 0;
+        if (selectedBodyId) {
+          const body = SOLAR_DATA.find((b) => b.id === selectedBodyId);
+          if (body) {
+            if (selectedMoonId) {
+              const moon = body.moons.find((m) => m.id === selectedMoonId);
+              if (moon) {
+                goalX = moon.worldPos.x;
+                goalY = moon.worldPos.y;
+                goalZ = moon.worldPos.z;
+              }
+            } else {
+              goalX = body.worldPos.x;
+              goalY = body.worldPos.y;
+              goalZ = body.worldPos.z;
+            }
+          }
+        }
+        cam.targetX += (goalX - cam.targetX) * 0.09;
+        cam.targetY += (goalY - cam.targetY) * 0.09;
+        cam.targetZ += (goalZ - cam.targetZ) * 0.09;
+        cam.zoom += (cam.goalZoom - cam.zoom) * 0.09;
+
+        // Clear deep space background
+        ctx.fillStyle = '#0A0E17';
+        ctx.fillRect(0, 0, width, height);
+
+        // Draw 3D starfield
+        stars.forEach((s) => {
+          const r = 1800;
+          const sx = r * Math.sin(s.phi) * Math.cos(s.theta + cam.yaw * 0.15);
+          const sy = r * Math.cos(s.phi);
+          const sz = r * Math.sin(s.phi) * Math.sin(s.theta + cam.yaw * 0.15);
+          const p = project(sx + cam.targetX, sy + cam.targetY, sz + cam.targetZ);
+          if (p && p.x >= 0 && p.x <= width && p.y >= 0 && p.y <= height) {
+            ctx.fillStyle = `rgba(223, 226, 239, ${s.alpha})`;
+            ctx.fillRect(p.x, p.y, s.size, s.size);
+          }
+        });
+
+        // Draw orbital paths
+        if (showOrbits) {
+          SOLAR_DATA.forEach((b) => {
+            if (b.orbitRadius === 0) return;
+            const isSelected = b.id === selectedBodyId;
+            ctx.beginPath();
+            const steps = 84;
+            const inc = b.inclination || 0;
+            let started = false;
+            for (let i = 0; i <= steps; i++) {
+              const a = (i / steps) * Math.PI * 2;
+              const ox = Math.cos(a) * b.orbitRadius;
+              const oz = Math.sin(a) * b.orbitRadius;
+              const oy = Math.sin(a) * b.orbitRadius * inc;
+              const p = project(ox, oy, oz);
+              if (p) {
+                if (!started) { ctx.moveTo(p.x, p.y); started = true; }
+                else ctx.lineTo(p.x, p.y);
+              }
+            }
+            ctx.strokeStyle = isSelected ? 'rgba(59, 130, 246, 0.72)' : 'rgba(66, 71, 84, 0.42)';
+            ctx.lineWidth = isSelected ? 1.5 : 1;
+            ctx.stroke();
+          });
+        }
+
+        // Draw asteroid belt
+        ctx.fillStyle = 'rgba(140, 144, 159, 0.45)';
+        asteroids.forEach((ast) => {
+          const a = ast.angle + simTime * 0.004;
+          const p = project(Math.cos(a) * ast.r, ast.y, Math.sin(a) * ast.r);
+          if (p) {
+            ctx.fillRect(p.x, p.y, ast.size, ast.size);
+          }
+        });
+
+        // Collect renderable bodies & moons for painter's depth sorting
+        const drawList = [];
+        SOLAR_DATA.forEach((b) => {
+          const p = project(b.worldPos.x, b.worldPos.y, b.worldPos.z);
+          if (p) {
+            b.screenPos = { x: p.x, y: p.y, scale: p.scale, r: Math.max(3, b.radius * p.scale) };
+            drawList.push({ kind: 'body', item: b, depth: p.depth, p });
+          } else {
+            b.screenPos = null;
+          }
+          b.moons.forEach((m) => {
+            const mp = project(m.worldPos.x, m.worldPos.y, m.worldPos.z);
+            if (mp) {
+              m.screenPos = { x: mp.x, y: mp.y, scale: mp.scale, r: Math.max(1.8, m.radius * mp.scale) };
+              drawList.push({ kind: 'moon', item: m, parent: b, depth: mp.depth, p: mp });
+            } else {
+              m.screenPos = null;
+            }
+          });
+        });
+
+        drawList.sort((a, b) => b.depth - a.depth);
+
+        // Draw sorted bodies and labels
+        drawList.forEach((entry) => {
+          if (entry.kind === 'body') {
+            const b = entry.item;
+            const { x, y, r } = b.screenPos;
+            drawBodySphere(b, x, y, r, b.id === 'sun');
+
+            // Selection reticle
+            if (b.id === selectedBodyId && !selectedMoonId) {
+              ctx.strokeStyle = '#3B82F6';
+              ctx.lineWidth = 1.5;
+              ctx.beginPath();
+              ctx.arc(x, y, r + 7, 0, Math.PI * 2);
+              ctx.stroke();
+            }
+
+            // Label
+            ctx.font = '500 12px "Geist", sans-serif';
+            ctx.fillStyle = b.id === selectedBodyId ? '#BFDBFE' : '#C2C6D6';
+            ctx.textAlign = 'center';
+            ctx.fillText(b.name, x, y + r + 15);
+          } else {
+            const m = entry.item;
+            const { x, y, r } = m.screenPos;
+            ctx.fillStyle = m.color;
+            ctx.beginPath();
+            ctx.arc(x, y, r, 0, Math.PI * 2);
+            ctx.fill();
+
+            if (entry.parent.id === selectedBodyId) {
+              if (m.id === selectedMoonId) {
+                ctx.strokeStyle = '#3B82F6';
+                ctx.lineWidth = 1.5;
+                ctx.beginPath();
+                ctx.arc(x, y, r + 5, 0, Math.PI * 2);
+                ctx.stroke();
+              }
+              ctx.font = '400 11px "Geist Mono", monospace';
+              ctx.fillStyle = m.id === selectedMoonId ? '#BFDBFE' : '#8C909F';
+              ctx.textAlign = 'center';
+              ctx.fillText(m.name, x, y + r + 12);
+            }
+          }
+        });
+
+        requestAnimationFrame(render);
+      }
+
+      // Build bottom orbital dock
+      function buildDock() {
+        const homeBtn = document.createElement('button');
+        homeBtn.type = 'button';
+        homeBtn.dataset.bodyId = 'overview';
+        homeBtn.className = 'dock-btn inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-dark-primary text-dark-on-primary font-label text-label-sm whitespace-nowrap transition-colors duration-state-change';
+        homeBtn.innerHTML = '<span class="material-symbols-outlined text-body-md" aria-hidden="true">public</span><span data-design-text-token="label-sm">Solar System</span>';
+        homeBtn.addEventListener('click', () => resetToOverview());
+        orbitalDock.appendChild(homeBtn);
+
+        SOLAR_DATA.forEach((b) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.dataset.bodyId = b.id;
+          btn.className = 'dock-btn inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-container-high font-label text-label-sm whitespace-nowrap transition-colors duration-state-change';
+          const dot = document.createElement('span');
+          dot.setAttribute('aria-hidden', 'true');
+          dot.className = 'w-2.5 h-2.5 rounded-full inline-block';
+          dot.style.backgroundColor = b.color;
+          const label = document.createElement('span');
+          label.setAttribute('data-design-text-token', 'label-sm');
+          label.textContent = b.name;
+          btn.appendChild(dot);
+          btn.appendChild(label);
+          btn.addEventListener('click', () => selectBody(b.id));
+          orbitalDock.appendChild(btn);
+        });
+      }
+
+      function updateDockActive() {
+        const activeId = selectedBodyId || 'overview';
+        orbitalDock.querySelectorAll('.dock-btn').forEach((btn) => {
+          const isActive = btn.dataset.bodyId === activeId;
+          btn.className = isActive
+            ? 'dock-btn inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-dark-primary text-dark-on-primary font-label text-label-sm whitespace-nowrap transition-colors duration-state-change'
+            : 'dock-btn inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-container-high font-label text-label-sm whitespace-nowrap transition-colors duration-state-change';
+        });
+      }
+
+      function selectBody(id, moonId) {
+        const body = SOLAR_DATA.find((b) => b.id === id);
+        if (!body) return;
+        selectedBodyId = id;
+        selectedMoonId = moonId || null;
+        cam.goalZoom = moonId ? 5.5 : (id === 'sun' ? 2.4 : 3.6);
+        exploreHint.hidden = true;
+        detailSheet.hidden = false;
+
+        const activeMoon = moonId ? body.moons.find((m) => m.id === moonId) : null;
+        focusIndicator.textContent = activeMoon ? `${body.name} · ${activeMoon.name}` : `Tracking ${body.name}`;
+
+        document.getElementById('detail-badge').textContent = activeMoon ? `Moon of ${body.name}` : body.type;
+        document.getElementById('detail-title').textContent = activeMoon ? activeMoon.name : body.name;
+        document.getElementById('detail-summary').textContent = activeMoon ? activeMoon.desc : body.summary;
+
+        // Populate metrics
+        const metricsEl = document.getElementById('detail-metrics');
+        metricsEl.innerHTML = '';
+        const metricList = activeMoon
+          ? [
+              { label: 'Diameter', value: activeMoon.diameter },
+              { label: 'Orbital Period', value: activeMoon.period },
+              { label: 'Parent Body', value: body.name },
+              { label: 'Status', value: 'Natural Satellite' }
+            ]
+          : body.metrics;
+
+        metricList.forEach((m) => {
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-elevated');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'elevated');
+          card.className = 'p-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-gutter-xs';
+          card.innerHTML = `
+            <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">${m.label}</span>
+            <span class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">${m.value}</span>
+          `;
+          metricsEl.appendChild(card);
+        });
+
+        // Populate facts
+        const factsEl = document.getElementById('detail-facts');
+        factsEl.innerHTML = '';
+        body.facts.forEach((f) => {
+          const row = document.createElement('div');
+          row.className = 'flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-dark-outline-variant last:border-b-0';
+          row.innerHTML = `
+            <dt class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">${f.k}</dt>
+            <dd class="font-mono text-mono-sm text-dark-on-surface tabular-nums text-right" data-design-text-token="mono-sm">${f.v}</dd>
+          `;
+          factsEl.appendChild(row);
+        });
+
+        // Populate Past History
+        const historyEl = document.getElementById('detail-history-list');
+        historyEl.innerHTML = '';
+        body.history.forEach((h) => {
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-elevated');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'elevated');
+          card.className = 'p-gutter-md rounded bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-gutter-xs';
+          card.innerHTML = `
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h4 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">${h.title}</h4>
+              <span class="font-mono text-mono-sm text-dark-tertiary tabular-nums" data-design-text-token="mono-sm">${h.year}</span>
+            </div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant text-pretty" data-design-text-token="body-sm">${h.desc}</p>
+          `;
+          historyEl.appendChild(card);
+        });
+
+        // Populate Moons
+        const moonsTabLabel = document.getElementById('tab-moons-label');
+        moonsTabLabel.textContent = `Moons (${body.moons.length})`;
+        const moonsEl = document.getElementById('detail-moons-list');
+        moonsEl.innerHTML = '';
+
+        if (body.moons.length === 0) {
+          const empty = document.createElement('div');
+          empty.className = 'p-gutter-md rounded bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-gutter-xs';
+          empty.innerHTML = `
+            <h4 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">No Natural Moons</h4>
+            <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">${body.name} orbits the Sun without any natural satellites. Its proximity to solar tidal forces prevents stable long-term moon capture.</p>
+          `;
+          moonsEl.appendChild(empty);
+        } else {
+          body.moons.forEach((m) => {
+            const card = document.createElement('div');
+            card.setAttribute('role', 'button');
+            card.setAttribute('tabindex', '0');
+            card.setAttribute('data-component-id', 'card-interactive-2');
+            card.setAttribute('data-component-type', 'card');
+            card.setAttribute('data-component-variant', 'interactive');
+            const isActiveMoon = m.id === selectedMoonId;
+            card.className = `p-gutter-md rounded border cursor-pointer transition-colors duration-state-change flex flex-col gap-gutter-xs ${
+              isActiveMoon
+                ? 'bg-dark-surface-container-high border-cobalt'
+                : 'bg-dark-surface-container-low border-dark-outline-variant hover:border-cobalt hover:bg-dark-surface-container-high'
+            }`;
+            card.innerHTML = `
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">${m.name}</span>
+                <span class="font-mono text-mono-sm text-dark-primary tabular-nums" data-design-text-token="mono-sm">${m.diameter} · ${m.period}</span>
+              </div>
+              <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">${m.desc}</p>
+            `;
+            card.addEventListener('click', () => selectBody(body.id, m.id));
+            moonsEl.appendChild(card);
+          });
+        }
+
+        updateDockActive();
+      }
+
+      function resetToOverview() {
+        selectedBodyId = null;
+        selectedMoonId = null;
+        cam.goalZoom = 1.05;
+        detailSheet.hidden = true;
+        exploreHint.hidden = false;
+        focusIndicator.textContent = 'Heliocentric Overview';
+        updateDockActive();
+      }
+
+      // Tab switching
+      const tabs = document.querySelectorAll('.detail-tab');
+      const panels = [
+        document.getElementById('panel-overview'),
+        document.getElementById('panel-history'),
+        document.getElementById('panel-moons')
+      ];
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          tabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', String(active));
+            t.tabIndex = active ? 0 : -1;
+            t.className = active
+              ? 'detail-tab py-gutter-sm px-gutter-sm border-b-2 border-cobalt text-dark-primary font-label text-label-lg text-center transition-colors duration-state-change'
+              : 'detail-tab py-gutter-sm px-gutter-sm border-b-2 border-transparent text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg text-center transition-colors duration-state-change';
+          });
+          const targetId = tab.getAttribute('aria-controls');
+          panels.forEach((p) => { p.hidden = p.id !== targetId; });
+        });
+      });
+
+      // Pointer drag & click selection on 3D canvas
+      let isDragging = false;
+      let dragMoved = false;
+      let lastX = 0, lastY = 0;
+
+      canvas.addEventListener('pointerdown', (e) => {
+        isDragging = true;
+        dragMoved = false;
+        lastX = e.clientX;
+        lastY = e.clientY;
+      });
+      window.addEventListener('pointermove', (e) => {
+        if (!isDragging) return;
+        const dx = e.clientX - lastX;
+        const dy = e.clientY - lastY;
+        if (Math.abs(dx) > 3 || Math.abs(dy) > 3) dragMoved = true;
+        cam.yaw += dx * 0.006;
+        cam.pitch = Math.max(-1.2, Math.min(1.2, cam.pitch + dy * 0.006));
+        lastX = e.clientX;
+        lastY = e.clientY;
+      });
+      window.addEventListener('pointerup', (e) => {
+        if (!isDragging) return;
+        isDragging = false;
+        if (!dragMoved && e.target === canvas) {
+          const rect = canvas.getBoundingClientRect();
+          const mx = e.clientX - rect.left;
+          const my = e.clientY - rect.top;
+          let hit = null;
+          let bestDist = Infinity;
+          SOLAR_DATA.forEach((b) => {
+            if (!b.screenPos) return;
+            const d = Math.hypot(mx - b.screenPos.x, my - b.screenPos.y);
+            if (d <= Math.max(18, b.screenPos.r + 10) && d < bestDist) {
+              bestDist = d;
+              hit = { bodyId: b.id, moonId: null };
+            }
+            b.moons.forEach((m) => {
+              if (!m.screenPos) return;
+              const md = Math.hypot(mx - m.screenPos.x, my - m.screenPos.y);
+              if (md <= Math.max(12, m.screenPos.r + 6) && md < bestDist) {
+                bestDist = md;
+                hit = { bodyId: b.id, moonId: m.id };
+              }
+            });
+          });
+          if (hit) selectBody(hit.bodyId, hit.moonId);
+        }
+      });
+
+      canvas.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        cam.goalZoom = Math.max(0.45, Math.min(8.5, cam.goalZoom * (e.deltaY > 0 ? 0.9 : 1.1)));
+      }, { passive: false });
+
+      // Controls
+      document.getElementById('btn-close-sheet').addEventListener('click', resetToOverview);
+      document.getElementById('btn-reset').addEventListener('click', resetToOverview);
+
+      document.getElementById('btn-orbits').addEventListener('click', function () {
+        showOrbits = !showOrbits;
+        this.setAttribute('aria-pressed', String(showOrbits));
+        this.classList.toggle('text-dark-primary', showOrbits);
+        this.classList.toggle('text-dark-on-surface-variant', !showOrbits);
+      });
+
+      document.getElementById('btn-pause').addEventListener('click', () => {
+        isPaused = !isPaused;
+        document.getElementById('icon-pause').textContent = isPaused ? 'play_arrow' : 'pause';
+      });
+
+      document.querySelectorAll('.speed-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          speedMultiplier = Number(btn.dataset.speed);
+          document.querySelectorAll('.speed-btn').forEach((b) => {
+            const active = b === btn;
+            b.className = active
+              ? 'speed-btn px-gutter-sm py-gutter-xs rounded font-mono text-mono-sm bg-dark-primary text-dark-on-primary transition-colors duration-state-change'
+              : 'speed-btn px-gutter-sm py-gutter-xs rounded font-mono text-mono-sm bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change';
+          });
+        });
+      });
+
+      buildDock();
+      requestAnimationFrame(render);
+    })();
+  </script>
+
+
+</body></html>
